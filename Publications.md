@@ -1,1 +1,5 @@
-Here is the list of publications related to this project:
+Here is the list of publications related to this project.
+
+# Journals
+
+# Conferences
