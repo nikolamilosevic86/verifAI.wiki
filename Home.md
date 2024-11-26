@@ -2,7 +2,7 @@ VerifAI is an Open-Source Generative Search Engine (or some may call it a Produc
 
 VerifAI is highly customizable, allowing the user to set their data stores, large language models, and verification. 
 
-VerifAI has been developed over the last quarter of 2023 and the 2024, as a collaboration between Bayer DSAI and The Institute for Artificial Intelligence Research and Development of Serbia. It has been tested with large corpus such as PubMed for fast retrieval. Many evaluations of both information retrieval, answer generation and answer verification were done, and published on various international conferences. You can check these articles here:
+VerifAI was started in late 2023 as a collaboration between Bayer DSAI and The Institute for Artificial Intelligence Research and Development of Serbia. It has been tested with large corpus such as PubMed for fast retrieval. Many evaluations of both information retrieval, answer generation and answer verification were done, and published on various international conferences. You can check these articles here:
 
 * [Adela Ljajić, Miloš Košprdić, Bojana Bašaragin, Darija Medvecki, Lorenzo Cassano, Nikola Milošević, “Scientific QA System with Verifiable Answers”, The 6th International Open Search Symposium 2024](https://arxiv.org/pdf/2407.11485) 
 * [Košprdić, M., Ljajić, A., Bašaragin, B., Medvecki, D., & Milošević, N. "Verif. ai: Towards an Open-Source Scientific Generative Question-Answering System with Referenced and Verifiable Answers." The Sixteenth International Conference on Evolving Internet INTERNET 2024 (2024).](https://arxiv.org/pdf/2402.18589.pdf) 
