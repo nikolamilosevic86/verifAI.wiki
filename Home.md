@@ -13,4 +13,8 @@ VerifAI has been developed over the last quarter of 2023 and the 2024, as a coll
 
 For summary of how VerifAI works, you can check the following [Towards Data Science article](https://towardsdatascience.com/verifai-project-open-source-biomedical-question-answering-with-verified-answers-5417cd9003e0) 
 
+
 For tutorial on how to install it, check the following [Towards Data Science article](https://towardsdatascience.com/how-to-easily-deploy-a-local-generative-search-engine-using-verifai-cdf9dedf53c0)
+
+
+You can also find information on the project at [https://verifai-project.com](https://verifai-project.com)
