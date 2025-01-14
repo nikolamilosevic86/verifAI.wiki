@@ -1,6 +1,7 @@
 # Basic overview
 
-![image](https://github.com/user-attachments/assets/29765eea-c98f-4c2e-95a1-838c912941f8)
+How does it work:
+![image](https://github.com/user-attachments/assets/847ec5e4-59d7-4242-a257-86fcec1f4552)
 
 
 # Search
