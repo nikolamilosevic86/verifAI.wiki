@@ -13,3 +13,4 @@ Here is the list of publications related to this project.
 # Video Presentations 
 
 * [Verif.ai: A Trustworthy Scientific Generative Search Engine | Milos Kosprdic | DSC ADRIA 24](https://www.youtube.com/watch?v=Khs-jSrXS-E)
+* [VerifAI: Biomedical QA with Verifiable Answers | Nikola Milosevic | DSC EUROPE 24](https://www.youtube.com/watch?v=V0TUyLo5iVs)
